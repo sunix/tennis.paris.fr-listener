@@ -321,7 +321,7 @@ To enable preview deployments, you need to configure a `SURGE_TOKEN` secret:
    - Value: Paste the token from step 3
    - Click "Add secret"
 
-Once configured, any contributor can use the `/preview` command on their pull requests.
+Once configured, the repository owner and collaborators can use the `/preview` command on any pull request. Comments from anyone else are ignored.
 
 ## License
 
